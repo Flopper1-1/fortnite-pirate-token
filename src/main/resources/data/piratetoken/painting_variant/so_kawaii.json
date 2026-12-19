@@ -1,0 +1,11 @@
+﻿{
+  "asset_id": "piratetoken:so_kawaii",
+  "width": 4,
+  "height": 2,
+  "title": {
+    "translate": "painting.piratetoken.so_kawaii.title"
+  },
+  "author": {
+    "translate": "painting.piratetoken.so_kawaii.author"
+  }
+}

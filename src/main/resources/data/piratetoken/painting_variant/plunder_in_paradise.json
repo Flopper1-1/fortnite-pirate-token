@@ -1,0 +1,11 @@
+﻿{
+  "asset_id": "piratetoken:plunder_in_paradise",
+  "width": 4,
+  "height": 2,
+  "title": {
+    "translate": "painting.piratetoken.plunder_in_paradise.title"
+  },
+  "author": {
+    "translate": "painting.piratetoken.plunder_in_paradise.author"
+  }
+}

@@ -1,0 +1,8 @@
+﻿{
+  "comparator_output": 4,
+  "description": {
+    "translate": "jukebox_song.piratetoken.wellerman"
+  },
+  "length_in_seconds": 156,
+  "sound_event": "piratetoken:music_disc.wellerman"
+}

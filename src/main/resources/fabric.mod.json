@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "piratetoken",
+  "version": "${version}",
+  "name": "Fortnite Pirate Token",
+  "description": "Adds the ultra-rare Fortnite Pirate Token to chests (1 in 137,500), complete with a special cutscene, Pirate Shop Access item, totem animation, and 14 minutes of completely free villager trades.",
+  "authors": [
+    "Flopper1-1"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.piratetoken.PirateTokenMod"
+    ],
+    "client": [
+      "com.piratetoken.client.PirateTokenClient"
+    ]
+  },
+  "mixins": [
+    "piratetoken.mixins.json",
+    {
+      "config": "piratetoken.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,11 @@
+﻿{
+  "asset_id": "piratetoken:oscars_wraps",
+  "width": 4,
+  "height": 2,
+  "title": {
+    "translate": "painting.piratetoken.oscars_wraps.title"
+  },
+  "author": {
+    "translate": "painting.piratetoken.oscars_wraps.author"
+  }
+}

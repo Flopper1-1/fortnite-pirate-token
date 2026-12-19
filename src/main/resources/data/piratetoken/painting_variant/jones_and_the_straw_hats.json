@@ -1,0 +1,11 @@
+﻿{
+  "asset_id": "piratetoken:jones_and_the_straw_hats",
+  "width": 4,
+  "height": 2,
+  "title": {
+    "translate": "painting.piratetoken.jones_and_the_straw_hats.title"
+  },
+  "author": {
+    "translate": "painting.piratetoken.jones_and_the_straw_hats.author"
+  }
+}

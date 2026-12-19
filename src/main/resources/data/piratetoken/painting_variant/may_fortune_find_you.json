@@ -1,0 +1,11 @@
+﻿{
+  "asset_id": "piratetoken:may_fortune_find_you",
+  "width": 4,
+  "height": 2,
+  "title": {
+    "translate": "painting.piratetoken.may_fortune_find_you.title"
+  },
+  "author": {
+    "translate": "painting.piratetoken.may_fortune_find_you.author"
+  }
+}

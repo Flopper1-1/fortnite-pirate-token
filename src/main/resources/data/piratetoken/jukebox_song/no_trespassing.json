@@ -1,0 +1,8 @@
+﻿{
+  "comparator_output": 1,
+  "description": {
+    "translate": "jukebox_song.piratetoken.no_trespassing"
+  },
+  "length_in_seconds": 180,
+  "sound_event": "piratetoken:music_disc.no_trespassing"
+}

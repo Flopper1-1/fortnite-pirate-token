@@ -1,0 +1,24 @@
+# Gradle & Build
+.gradle/
+build/
+out/
+releases/
+
+# IDE & OS
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
+
+# Minecraft Run Dir & Logs
+run/
+logs/
+*.log
+*.hprof
+hs_err_pid*.log

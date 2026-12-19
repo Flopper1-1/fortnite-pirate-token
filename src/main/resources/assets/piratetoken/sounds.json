@@ -1,0 +1,42 @@
+{
+  "music_disc.no_trespassing": {
+    "sounds": [
+      {
+        "name": "piratetoken:music/no_trespassing",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.london": {
+    "sounds": [
+      {
+        "name": "piratetoken:music/london",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.pppp": {
+    "sounds": [
+      {
+        "name": "piratetoken:music/pppp",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.wellerman": {
+    "sounds": [
+      {
+        "name": "piratetoken:music/wellerman",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.i_follow_rivers": {
+    "sounds": [
+      {
+        "name": "piratetoken:music/i_follow_rivers",
+        "stream": true
+      }
+    ]
+  }
+}

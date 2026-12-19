@@ -1,0 +1,8 @@
+﻿{
+  "comparator_output": 5,
+  "description": {
+    "translate": "jukebox_song.piratetoken.i_follow_rivers"
+  },
+  "length_in_seconds": 220,
+  "sound_event": "piratetoken:music_disc.i_follow_rivers"
+}
